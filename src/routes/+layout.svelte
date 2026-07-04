@@ -1,6 +1,7 @@
 <script>
 import '../app.css';
 import { page } from '$app/stores';
+import UpdateBanner from '$lib/UpdateBanner.svelte';
 const nav = [{ href: '/', label: 'Home' }, { href: '/purchasing', label: 'Purchasing' }, { href: '/receiving', label: 'Receiving' }, { href: '/reference', label: 'Reference' }];
 let open = false;
 </script>
@@ -30,3 +31,5 @@ let open = false;
 <slot />
 </main>
 </div>
+
+<UpdateBanner />
